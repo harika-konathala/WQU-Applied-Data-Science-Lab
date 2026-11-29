@@ -1,17 +1,20 @@
-# Project 04: Predicting Earthquake Damage in Nepal
+# Project 04: Earthquake Damage in Nepal
 
 ## Overview
 
-This project focuses on analyzing earthquake damage data in Nepal and developing machine learning models to predict the level of building damage caused by earthquakes. The objective is to understand the factors influencing structural damage and classify buildings based on their damage severity.
+This project focuses on predicting the level of building damage caused by the 2015 Gorkha earthquake in Nepal. The objective is to develop machine learning classification models to predict building damage levels using structural and geographical characteristics.
+
+The project involves extracting data from a SQLite database, performing exploratory data analysis, building predictive models, and investigating potential biases in the data that could lead to discriminatory outcomes.
 
 ## Objectives
 
-- Explore and understand earthquake damage data from Nepal.
-- Analyze building characteristics and earthquake-related features.
-- Identify factors influencing building damage.
-- Perform data cleaning and preprocessing.
-- Develop classification models to predict building damage levels.
-- Evaluate model performance using appropriate classification metrics.
+- Explore earthquake damage data from Nepal.
+- Extract data from a SQLite database.
+- Analyze building characteristics and damage patterns.
+- Clean and preprocess the dataset.
+- Develop Logistic Regression and Decision Tree classification models.
+- Evaluate model performance.
+- Investigate data bias and potential discrimination in predictive models.
 
 ## Skills & Technologies
 
@@ -20,28 +23,32 @@ This project focuses on analyzing earthquake damage data in Nepal and developing
 - NumPy
 - Matplotlib
 - Seaborn
+- SQLite
+- SQL
 - Scikit-learn
-- Data Cleaning
 - Exploratory Data Analysis
+- Data Cleaning
 - Feature Engineering
 - Logistic Regression
 - Decision Trees
-- Random Forest
-- Classification Models
+- Classification
+- Model Evaluation
+- Bias and Fairness Analysis
 
 ## Project Workflow
 
-1. Data collection and loading
+1. Data extraction from SQLite
 2. Data cleaning and preprocessing
 3. Exploratory Data Analysis
 4. Feature engineering
 5. Classification model development
-6. Model evaluation
-7. Model comparison
-8. Interpretation of results
+6. Logistic Regression implementation
+7. Decision Tree implementation
+8. Model evaluation and comparison
+9. Bias and discrimination analysis
 
 ## Key Learning Outcomes
 
-Gained experience in classification problems, handling structured datasets, feature engineering, predictive modeling, model evaluation, and understanding the factors influencing earthquake-related building damage.
+Gained practical experience in database management, SQL, classification modeling, predictive analytics, model evaluation, and identifying potential bias and discrimination in machine learning systems.
 
 *Note: Add your own verified model results, visualizations and permitted project files here.*
